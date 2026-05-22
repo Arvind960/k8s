@@ -1,34 +1,34 @@
-# Radar
+# K8s
 
-<a href="https://www.producthunt.com/products/radar-7?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_campaign=badge-radar-42edb7b0-e388-4fa8-9ba5-4876c2c0d638" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=1130618&theme=neutral&period=daily" alt="Radar - The missing open-source Kubernetes UI | Product Hunt" width="250" height="54" /></a>
+<a href="https://www.producthunt.com/products/k8s-7?embed=true&utm_source=badge-top-post-badge&utm_medium=badge&utm_campaign=badge-k8s-42edb7b0-e388-4fa8-9ba5-4876c2c0d638" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=1130618&theme=neutral&period=daily" alt="K8s - The missing open-source Kubernetes UI | Product Hunt" width="250" height="54" /></a>
 
 **Modern Kubernetes visibility.**
 <br>Local-first. No account. No cloud dependency. Blazing Fast.
 
-🌐 **[radarhq.io](https://radarhq.io)** · [Docs](https://radarhq.io/docs) · [Releases](https://github.com/skyhook-io/radar/releases)
+🌐 **[k8shq.io](https://k8shq.io)** · [Docs](https://k8shq.io/docs) · [Releases](https://github.com/skyhook-io/k8s/releases)
 
 Topology, event timeline, and service traffic — plus resource browsing, Helm management, and GitOps support for FluxCD and ArgoCD.
 
-[![CI](https://github.com/skyhook-io/radar/actions/workflows/ci.yml/badge.svg)](https://github.com/skyhook-io/radar/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/skyhook-io/radar?logo=github)](https://github.com/skyhook-io/radar/releases/latest)
-[![Go Report Card](https://goreportcard.com/badge/github.com/skyhook-io/radar?v=2)](https://goreportcard.com/report/github.com/skyhook-io/radar)
-[![Downloads](https://img.shields.io/github/downloads/skyhook-io/radar/total?logo=github)](https://github.com/skyhook-io/radar/releases)
+[![CI](https://github.com/skyhook-io/k8s/actions/workflows/ci.yml/badge.svg)](https://github.com/skyhook-io/k8s/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/skyhook-io/k8s?logo=github)](https://github.com/skyhook-io/k8s/releases/latest)
+[![Go Report Card](https://goreportcard.com/badge/github.com/skyhook-io/k8s?v=2)](https://goreportcard.com/report/github.com/skyhook-io/k8s)
+[![Downloads](https://img.shields.io/github/downloads/skyhook-io/k8s/total?logo=github)](https://github.com/skyhook-io/k8s/releases)
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/Go-1.26+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 
 Visualize your cluster topology, browse resources, stream logs, exec into pods, inspect container image filesystems, manage Helm releases, monitor GitOps workflows (FluxCD & ArgoCD), and forward ports - all from a single binary with zero cluster-side installation.
 
 <p align="center">
-  <img src="docs/screenshot.png" alt="Radar Screenshot" width="800">
+  <img src="docs/screenshot.png" alt="K8s Screenshot" width="800">
 </p>
 
 **Install and run in 30 seconds:**
 ```bash
-curl -fsSL https://get.radarhq.io | sh && kubectl radar
+curl -fsSL https://get.k8shq.io | sh && kubectl k8s
 ```
 [More installation options ↓](#installation)
 
-## Why Radar?
+## Why K8s?
 
 - **Zero install on your cluster** — runs on your laptop, talks to the K8s API directly
 - **Single binary** — no dependencies, no agents, no CRDs
@@ -36,7 +36,7 @@ curl -fsSL https://get.radarhq.io | sh && kubectl radar
 - **Airgapped-ready** — no external network calls, works in isolated environments
 - **Real-time** — watches your cluster via informers, pushes updates to the browser via SSE
 - **Works everywhere** — GKE, EKS, AKS, minikube, kind, k3s, or any conformant cluster
-- **AI-ready** — built-in [MCP server](docs/mcp.md) lets AI assistants query your cluster through Radar
+- **AI-ready** — built-in [MCP server](docs/mcp.md) lets AI assistants query your cluster through K8s
 - **In-cluster option** — deploy with Helm for shared team access with RBAC-scoped permissions
 
 ---
@@ -45,15 +45,15 @@ curl -fsSL https://get.radarhq.io | sh && kubectl radar
 
 **Quick Install:**
 ```bash
-curl -fsSL https://get.radarhq.io | sh
+curl -fsSL https://get.k8shq.io | sh
 ```
 
 **Homebrew:**
 ```bash
-brew install skyhook-io/tap/radar
+brew install skyhook-io/tap/k8s
 ```
 
-Then run: `kubectl radar` (or simply `radar`)
+Then run: `kubectl k8s` (or simply `k8s`)
 
 <details>
 <summary><b>More install options</b> — Desktop App (macOS/Linux/Windows), Krew, Scoop, In-Cluster Helm</summary>
@@ -62,21 +62,21 @@ Then run: `kubectl radar` (or simply `radar`)
 
 **Krew (kubectl plugin manager):**
 ```bash
-kubectl krew install radar
+kubectl krew install k8s
 ```
 
 **Scoop (Windows):**
 ```powershell
 scoop bucket add skyhook https://github.com/skyhook-io/scoop-bucket
-scoop install radar
+scoop install k8s
 ```
 
 **PowerShell (Windows):**
 ```powershell
-irm https://get.radarhq.io/install.ps1 | iex
+irm https://get.k8shq.io/install.ps1 | iex
 ```
 
-**Direct download** — [GitHub Releases](https://github.com/skyhook-io/radar/releases) for macOS, Linux, or Windows.
+**Direct download** — [GitHub Releases](https://github.com/skyhook-io/k8s/releases) for macOS, Linux, or Windows.
 
 #### Desktop App
 
@@ -84,26 +84,26 @@ Native desktop app — no terminal needed.
 
 **Homebrew (macOS):**
 ```bash
-brew install --cask skyhook-io/tap/radar-desktop
+brew install --cask skyhook-io/tap/k8s-desktop
 ```
 
 **Debian/Ubuntu:**
 ```bash
-sudo apt install ./radar-desktop_*.deb
+sudo apt install ./k8s-desktop_*.deb
 ```
 
 **Fedora/RHEL:**
 ```bash
-sudo rpm -i radar-desktop_*.rpm
+sudo rpm -i k8s-desktop_*.rpm
 ```
 
 **Scoop (Windows):**
 ```powershell
 scoop bucket add skyhook https://github.com/skyhook-io/scoop-bucket
-scoop install radar-desktop
+scoop install k8s-desktop
 ```
 
-**Windows (direct download)** — [GitHub Releases](https://github.com/skyhook-io/radar/releases).
+**Windows (direct download)** — [GitHub Releases](https://github.com/skyhook-io/k8s/releases).
 
 #### In-Cluster Deployment
 
@@ -111,7 +111,14 @@ Deploy to your cluster for shared team access:
 
 ```bash
 helm repo add skyhook https://skyhook-io.github.io/helm-charts
-helm install radar skyhook/radar -n radar --create-namespace
+helm install k8s skyhook/radar -n k8s --create-namespace
+```
+
+**With Caretta traffic monitoring:**
+
+```bash
+helm install k8s skyhook/radar -n k8s --create-namespace \
+  --set traffic.prometheusUrl=http://caretta-vm.caretta.svc.cluster.local:8428
 ```
 
 See the [In-Cluster Deployment Guide](docs/in-cluster.md) for ingress, authentication, and RBAC configuration.
@@ -124,10 +131,10 @@ See the [In-Cluster Deployment Guide](docs/in-cluster.md) for ingress, authentic
 
 ```bash
 # Opens browser automatically
-kubectl radar
+kubectl k8s
 
 # Or simply
-radar
+k8s
 ```
 
 **CLI Flags**
@@ -140,7 +147,7 @@ radar
 | `--port` | `9280` | Server port |
 | `--no-browser` | `false` | Don't auto-open browser |
 | `--timeline-storage` | `memory` | Timeline storage backend: `memory` or `sqlite` |
-| `--timeline-db` | `~/.radar/timeline.db` | Path to SQLite database (when using sqlite storage) |
+| `--timeline-db` | `~/.k8s/timeline.db` | Path to SQLite database (when using sqlite storage) |
 | `--history-limit` | `10000` | Maximum events to retain in timeline |
 | `--disable-exec` | `false` | Disable terminal and debug shell |
 | `--disable-helm-write` | `false` | Disable Helm write operations |
@@ -245,7 +252,7 @@ Monitor, diagnose, and manage FluxCD and ArgoCD resources from a dedicated GitOp
 - Fleet view + per-app detail page (Topology / Changes / Activity tabs) for **ArgoCD** (`Application`, `ApplicationSet`, `AppProject`) and **FluxCD** (`GitRepository`, `OCIRepository`, `HelmRepository`, `Bucket`, `Kustomization`, `HelmRelease`, `Alert`)
 - **Diagnosis pipeline** — field-level drift, recent events per resource, stuck-drift-loop detection, parsed operation-failures, structured one-click remediation
 - **Lifecycle awareness** — `Terminating` chip replaces stale Sync/Health badges; severity ramps with deletion age; mutating ops refuse on zombies
-- **Cross-linked from the rest of Radar** — `Managed by` chip in resource drawers, GitOps routing from Topology + Timeline + Helm view, `Consumed by` panel on Flux source CRs
+- **Cross-linked from the rest of K8s** — `Managed by` chip in resource drawers, GitOps routing from Topology + Timeline + Helm view, `Consumed by` panel on Flux source CRs
 - **MCP integration** — `manage_gitops` exposes sync / suspend / resume / reconcile / rollback with lifecycle-aware refusal
 
 See the [GitOps guide](docs/gitops.md) for the full feature matrix, RBAC requirements, demo cluster, and single-cluster scope notes.
@@ -289,7 +296,7 @@ Proactive best-practices scanner with 31 checks across security, reliability, an
 
 ### AI Integration (MCP) <sup>beta</sup>
 
-Radar includes a built-in [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server that lets AI assistants — Claude, Cursor, Copilot, and others — query your cluster through Radar.
+K8s includes a built-in [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server that lets AI assistants — Claude, Cursor, Copilot, and others — query your cluster through K8s.
 
 Instead of raw `kubectl` output (verbose YAML that burns through LLM context windows), your AI gets pre-processed, token-optimized data: topology graphs, health assessments, deduplicated events, and filtered logs. Read tools are strictly read-only; write tools (restart, scale, sync) are clearly annotated and non-destructive.
 
@@ -297,7 +304,7 @@ Enabled by default. Disable with `--no-mcp`. See the **[MCP Guide](docs/mcp.md)*
 
 ### Authentication
 
-For shared in-cluster deployments, Radar supports optional user authentication with per-user Kubernetes RBAC.
+For shared in-cluster deployments, K8s supports optional user authentication with per-user Kubernetes RBAC.
 
 - **Proxy mode** — works with oauth2-proxy, Pomerium, Cloudflare Access, or any auth proxy that sets forwarded headers
 - **OIDC mode** — built-in login via Google, Okta, Dex, Keycloak, or any OIDC provider
@@ -310,7 +317,7 @@ No auth by default (local use). See the **[Authentication Guide](docs/authentica
 
 ## Supported Resources
 
-Radar auto-discovers any CRD in your cluster. Popular tools get [dedicated integrations](docs/integrations.md) with topology edges, detail views, and AI summaries.
+K8s auto-discovers any CRD in your cluster. Popular tools get [dedicated integrations](docs/integrations.md) with topology edges, detail views, and AI summaries.
 
 **Default chart RBAC** covers the built-in Kubernetes kinds listed below — Workloads, Networking (including NetworkPolicies and PodDisruptionBudgets), Configuration, Storage (PersistentVolumes, PersistentVolumeClaims, StorageClasses), HorizontalPodAutoscalers, ServiceAccounts, LimitRanges, Nodes, Namespaces, and Events. RBAC objects (Roles, ClusterRoles, RoleBindings, ClusterRoleBindings) are opt-in via `rbac.viewRBAC=true`. **CRD-based integrations** (Gateway API, VerticalPodAutoscaler, ArgoCD, FluxCD, cert-manager, etc.) need both the CRD installed in your cluster *and* read access granted — most groups are default-on under `rbac.crdGroups.<name>` (e.g. `gatewayApi`, `verticalPodAutoscaler`); check `values.yaml` or add custom rules via `rbac.additionalRules`.
 
@@ -379,8 +386,8 @@ See the **[Development Guide](DEVELOPMENT.md)** for building from source, archit
 
 Quick start:
 ```bash
-git clone https://github.com/skyhook-io/radar.git
-cd radar
+git clone https://github.com/skyhook-io/k8s.git
+cd k8s
 make deps
 
 # Terminal 1: Frontend with hot reload (port 9273)
@@ -400,9 +407,9 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 
 ## About
 
-Radar is built and maintained by [Skyhook](https://skyhook.io) (YC W23) and is open source under Apache-2.0. The OSS version is fully featured and the recommended way to run Radar.
+K8s is built and maintained by [Skyhook](https://skyhook.io) (YC W23) and is open source under Apache-2.0. The OSS version is fully featured and the recommended way to run K8s.
 
-For teams that want hosted multi-cluster Radar with SSO and shared dashboards, we also offer [Radar Cloud](https://radarhq.io).
+For teams that want hosted multi-cluster K8s with SSO and shared dashboards, we also offer [K8s Cloud](https://k8shq.io).
 
 ---
 
